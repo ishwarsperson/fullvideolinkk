@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://kingdomparlor.com/vgiu87v39?key=3aa2429e1bb64415b0a7d0baf0126475",
+      "permanent": true
+    }
+  ]
+}
